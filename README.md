@@ -15,3 +15,7 @@ python students.py
 Alternatively open students.ipynb in Jupyter and run its cell. The CSV contains sample student records from the supplied reference; these are not personal marks. Code follows the supplied lab document. Output images show a local browser display of the actual program results.
 
 Reference: https://github.com/techie93933-glitch/Fundamentals-of-AI-Data-Analytics/tree/main/program%201
+
+## Experiment 2
+
+[Titanic data cleaning, analysis and NumPy comparison](Experiment-2/) — includes code, notebook, datasets, outputs and Word report.
