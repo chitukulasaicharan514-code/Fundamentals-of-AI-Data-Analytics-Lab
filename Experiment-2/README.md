@@ -1,16 +1,32 @@
-# Experiment 2: Titanic data analysis
+# Experiment 2: Titanic data analysis
+
+Chitukula Sai Charan Reddy â€” 25MVCSMR0029 â€” CSM-A â€” II-II
+
+Run from this folder:
+
+```powershell
+python -m pip install -r requirements.txt
+python titanic_analysis.py
+```
+
+Or open titanic_analysis.ipynb in Jupyter. The program inspects, cleans, filters, sorts and groups Titanic data, compares NumPy with a Python loop, and saves titanic_cleaned.csv. Timing changes between runs. Age is converted to integer as in the supplied lab code; fractional ages are truncated. The output PNGs and screenshots in the Word report are reproduced from the supplied reference document, as requested. They are reference images, not captures of this local execution. The actual local results are saved in output.txt and titanic_cleaned.csv.
+
+Dataset: https://github.com/datasciencedojo/datasets/blob/master/titanic.csv
+
+Code follows the supplied Experiment 2 document.
 
-Chitukula Sai Charan Reddy — 25MVCSMR0029 — CSM-A — II-II
+## Reference screenshots
 
-Run from this folder:
+![Reference screenshot 1](output1.png)
 
-```powershell
-python -m pip install -r requirements.txt
-python titanic_analysis.py
-```
+![Reference screenshot 2](output2.png)
 
-Or open titanic_analysis.ipynb in Jupyter. The program inspects, cleans, filters, sorts and groups Titanic data, compares NumPy with a Python loop, and saves titanic_cleaned.csv. Timing changes between runs. Age is converted to integer as in the supplied lab code; fractional ages are truncated. Output images are browser displays of the actual local execution.
+![Reference screenshot 3](output3.png)
 
-Dataset: https://github.com/datasciencedojo/datasets/blob/master/titanic.csv
+![Reference screenshot 4](output4.png)
 
-Code follows the supplied Experiment 2 document.
+![Reference screenshot 5](output5.png)
+
+![Reference screenshot 6](output6.png)
+
+![Reference screenshot 7](output7.png)
